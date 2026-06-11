@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# Models
+models/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Tracker store
+tracker_store/
+trackers/
+
+
+# Eval datasets
+.jbeval/
+
+# Logs
+*.log
+logs/
